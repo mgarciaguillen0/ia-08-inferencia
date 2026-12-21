@@ -17,3 +17,12 @@ The model runs with Docker on the machine described in `MACHINE.md`. If it is re
 - Ask before stopping a container, downloading an image or a model, or deleting a volume.
 - Never stop, reuse or remove a container that this project did not start.
 - Explanations to the user in Catalan. File contents in English.
+
+## Lab
+
+- `models/`: one file per configuration, named `<engine>-<model>-<quantization>`.
+- `tests/`: the quick test. It is always the same script: do not change it between configurations.
+- `results/`: one folder per test, named with the date and the configuration.
+- `HISTORY.md`: one row per test, also when the configuration is discarded.
+- Change only one thing between two configurations.
+- Only one configuration runs at a time, unless the user says otherwise.
