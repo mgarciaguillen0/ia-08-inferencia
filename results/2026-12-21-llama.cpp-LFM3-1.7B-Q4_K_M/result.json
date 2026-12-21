@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-21",
+  "configuration": "llama.cpp-LFM3-1.7B-Q4_K_M",
+  "model": "LiquidAI/LFM3-1.7B-GGUF:Q4_K_M",
+  "prefill_tps": 283.55,
+  "generation_tps": 38.4,
+  "score": 10,
+  "questions": [
+    {
+      "id": "calc-1",
+      "category": "calculation",
+      "correct": true,
+      "expected": "391",
+      "answer": "391"
+    },
+    {
+      "id": "calc-2",
+      "category": "calculation",
+      "correct": true,
+      "expected": "12:15",
+      "answer": "\\boxed{12:15}"
+    },
+    {
+      "id": "calc-3",
+      "category": "logic",
+      "correct": true,
+      "expected": "yes",
+      "answer": "yes"
+    },
+    {
+      "id": "extract-1",
+      "category": "extraction",
+      "correct": true,
+      "expected": {
+        "name": "Maria Lopez",
+        "age": 34,
+        "city": "Barcelona"
+      },
+      "answer": "{\n  \"name\": \"Maria Lopez\",\n  \"age\": 34,\n  \"city\": \"Barcelona\"\n}"
+    },
+    {
+      "id": "extract-2",
+      "category": "extraction",
+      "correct": true,
+      "expected": {
+        "product": "Wireless Mouse",
+        "price": 25,
+        "in_stock": true
+      },
+      "answer": "{\n  \"product\": \"Wireless Mouse\",\n  \"price\": 25,\n  \"in_stock\": true\n}"
+    },
+    {
+      "id": "extract-3",
+      "category": "extraction",
+      "correct": true,
+      "expected": {
+        "flight": "IB6123",
+        "from": "Madrid",
+        "to": "London"
+      },
+      "answer": "{\n  \"flight\": \"IB6123\",\n  \"from\": \"Madrid\",\n  \"to\": \"London\"\n}"
+    },
+    {
+      "id": "format-1",
+      "category": "format",
+      "correct": true,
+      "expected": "UPPERCASE",
+      "answer": "UPPERCASE"
+    },
+    {
+      "id": "format-2",
+      "category": "format",
+      "correct": true,
+      "expected": "any single lowercase word",
+      "answer": "hat"
+    },
+    {
+      "id": "tool-1",
+      "category": "tool",
+      "correct": true,
+      "expected": "tool_calls get_weather(city=Paris, unit=celsius)",
+      "answer": {
+        "tool_calls": [
+          {
+            "id": "xpbcwjHCKwVUvaYgvElUHd2bhLdaGtXi",
+            "type": "function",
+            "function": {
+              "name": "get_weather",
+              "arguments": "{\"city\":\"Paris\",\"unit\":\"celsius\"}"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "tool-2",
+      "category": "tool",
+      "correct": true,
+      "expected": "tool_calls get_weather(city=Tokyo, unit=fahrenheit)",
+      "answer": {
+        "tool_calls": [
+          {
+            "id": "2eHzA7pYWh6IPmPqIpbEgbwsZHtVMBgq",
+            "type": "function",
+            "function": {
+              "name": "get_weather",
+              "arguments": "{\"city\":\"Tokyo\",\"unit\":\"fahrenheit\"}"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
